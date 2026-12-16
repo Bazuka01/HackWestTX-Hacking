@@ -9,6 +9,8 @@ Information about campus organizations is often spread across Instagram, univers
 
 ConnectX gives each student a short, personalized list of organizations and a focused calendar of upcoming events.
 
+Check it out here: https://web-swart-beta-63y70l66qs.vercel.app/
+
 Features
 
 Secure login and signup through Auth0
